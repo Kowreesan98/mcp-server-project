@@ -1,0 +1,16 @@
+LLM RAG Pipeline in AI Development:
+
+RAG (Retrieval-Augmented Generation) enhances LLMs by combining them with external knowledge retrieval. 
+
+Key Pipeline Steps:
+1. Document Ingestion - Load and chunk documents into manageable pieces
+2. Embedding - Convert text chunks into vector embeddings using embedding models
+3. Vector Storage - Store embeddings in a vector database (Pinecone, Chroma, Weaviate)
+4. Query Processing - User query is also converted to embeddings
+5. Retrieval - Semantic search finds most relevant document chunks
+6. Context Augmentation - Retrieved chunks are added to the LLM prompt
+7. Generation - LLM generates response using both its knowledge and retrieved context
+
+Benefits: Reduces hallucinations, provides up-to-date info, enables source citations, works with private data without retraining.
+
+Common Tools: LangChain, LlamaIndex, vector DBs (Pinecone, Chroma), embedding models (OpenAI, Cohere)
